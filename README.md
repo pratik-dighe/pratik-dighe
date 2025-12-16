@@ -1,29 +1,10 @@
 # 👋 Hi, I'm Pratik Dighe
 
-
-## 🧑‍💻 Skills
-
-### 🌐 Frontend
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,angular,react" />
-</p>
-
-### 🗄️ Database
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql" />
-</p>
-
-### 🛠 Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
-
-<p align="left">📊 Jaspersoft Studio</p>
-
----
+🧑‍💻 Skills
+💻 Programming Languages
+📚 Libraries & Frameworks
+🗄️ Databases
+🛠 Tools
 
 ## 📫 Contact
 
